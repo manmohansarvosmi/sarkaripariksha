@@ -13,10 +13,10 @@ import org.springframework.context.annotation.Configuration;
 @Getter
 public class RazorpayConfig {
 
-    @Value("${razorpay.key.id:rzp_test_1DP5mmOlF5G5ag}")
+    @Value("${razorpay.key.id:rzp_live_UDXlQ4Cbaes6Hc}")
     private String keyId;
 
-    @Value("${razorpay.key.secret:s1sXw1YQ9XoV0Yq8R3N4k5M6}")
+    @Value("${razorpay.key.secret:8Pqt2jNjE9q9H5KV6aDCqELZ}")
     private String keySecret;
 
     @Value("${razorpay.currency:INR}")
@@ -25,7 +25,7 @@ public class RazorpayConfig {
     @Value("${razorpay.company.name:Sarkari Pariksha}")
     private String companyName;
 
-    @Value("${razorpay.webhook.secret:}")
+    @Value("${razorpay.webhook.secret:PR_HELIXIONINNOVATIONS_WEBHOOK_SECURE_7xK9mP2vL8qR5nT3}")
     private String webhookSecret;
 
     @Bean
